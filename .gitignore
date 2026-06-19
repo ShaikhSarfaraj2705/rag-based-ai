@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Audio & Video
+audios/
+videos/
+*.mp3
+*.webm
+*.mp4
+
+# Large files
+*.zip
+*.joblib
+
+# Output files
+response.txt
+output.json
